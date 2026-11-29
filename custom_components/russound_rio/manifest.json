@@ -23,7 +23,7 @@
     "aiorussound"
   ],
   "requirements": [
-    "aiorussound==5.0.2"
+    "aiorussound>=5.0.2"
   ],
   "version": "5.0.2-steady.1",
   "zeroconf": [
