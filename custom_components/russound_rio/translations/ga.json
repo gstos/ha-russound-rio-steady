@@ -1,0 +1,125 @@
+{
+    "common": {
+        "error_cannot_connect": "Theip ar cheangal leis an ngl\u00e9as Russound. Cinntigh go bhfuil an gl\u00e9as cumhachtaithe agus ceangailte leis an l\u00edonra. Bain triail as an ngl\u00e9as a athch\u00fars\u00e1il mura gceangla\u00edonn s\u00e9."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "T\u00e1 an gl\u00e9as cumraithe cheana f\u00e9in",
+            "cannot_connect": "Theip ar cheangal leis an ngl\u00e9as Russound. Cinntigh go bhfuil an gl\u00e9as cumhachtaithe agus ceangailte leis an l\u00edonra. Bain triail as an ngl\u00e9as a athch\u00fars\u00e1il mura gceangla\u00edonn s\u00e9.",
+            "wrong_device": "N\u00ed hionann an rialt\u00f3ir Russound seo agus ID an ghl\u00e9is at\u00e1 ann cheana f\u00e9in. Cinntigh gur iontr\u00e1ladh an seoladh IP ceart."
+        },
+        "error": {
+            "cannot_connect": "Theip ar cheangal leis an ngl\u00e9as Russound. Cinntigh go bhfuil an gl\u00e9as cumhachtaithe agus ceangailte leis an l\u00edonra. Bain triail as an ngl\u00e9as a athch\u00fars\u00e1il mura gceangla\u00edonn s\u00e9."
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "Ar mhaith leat {name} a chur ar bun?"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "\u00d3stach",
+                    "port": "Port"
+                },
+                "description": "Athchumraigh do rialt\u00f3ir Russound."
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "R\u00e1ta baud",
+                    "device": "Gl\u00e9as"
+                },
+                "data_description": {
+                    "baudrate": "Luas cumars\u00e1ide an naisc sraitheach.",
+                    "device": "Roghnaigh an port sraitheach at\u00e1 ceangailte le do ghl\u00e9as."
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "\u00d3stach",
+                    "name": "Ainm",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "Seoladh IP an rialaitheora Russound.",
+                    "port": "Calafort an rialaitheora Russound."
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "Cine\u00e1l nasc"
+                },
+                "data_description": {
+                    "type": "Roghnaigh conas a bhfuil do rialt\u00f3ir Russound ceangailte."
+                },
+                "description": "Roghnaigh conas a bhfuil do rialt\u00f3ir ceangailte. Taca\u00edonn gach gl\u00e9as Russound RIO le nasc thar TCP/IP. Is f\u00e9idir roinnt rialt\u00f3ir\u00ed n\u00edos sine a nascadh ag baint \u00fas\u00e1ide as rialt\u00f3ir\u00ed USB-go-sraitheach ar mhaithe le cobhsa\u00edocht m\u00e1 t\u00e1 an port sraitheach cumraithe do Russound RIO."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Iarmh\u00e9id"
+            },
+            "bass": {
+                "name": "Dord"
+            },
+            "treble": {
+                "name": "Tribil"
+            },
+            "turn_on_volume": {
+                "name": "Toirt an chasadh air"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "M\u00f3d c\u00f3isire",
+                "state": {
+                    "master": "Ceannaire",
+                    "off": "As",
+                    "on": "Ar si\u00fal"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Treise"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "Earr\u00e1id ag forghn\u00edomh\u00fa {function_name} ar eintiteas {entity_id}"
+        },
+        "entry_cannot_connect": {
+            "message": "Earr\u00e1id agus ceangal \u00e1 dh\u00e9anamh le {host}:{port}"
+        },
+        "missing_preset": {
+            "message": "N\u00edl an r\u00e9amhshocr\u00fa sonraithe ar f\u00e1il don fhoinse seo: {preset_id}"
+        },
+        "preset_non_integer": {
+            "message": "N\u00ed m\u00f3r don r\u00e9amhshocr\u00fa a bheith ina shl\u00e1nuimhir, fuair: {preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Cine\u00e1l me\u00e1n nach dtaca\u00edtear leis do chrios Russound: {media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "Eisiamh foinse crios"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "Nuair a bh\u00edonn s\u00e9 cumasaithe, cuireann Home Assistant foins\u00ed at\u00e1 d\u00edchumasaithe do chrios i bhfolach \u00f3n liosta foins\u00ed don chrios sin."
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "Sraitheach/USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}

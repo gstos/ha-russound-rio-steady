@@ -1,0 +1,130 @@
+{
+    "common": {
+        "error_cannot_connect": "Nem siker\u00fclt csatlakozni a Russound eszk\u00f6zh\u00f6z. K\u00e9rj\u00fck, gy\u0151z\u0151dj\u00f6n meg arr\u00f3l, hogy az eszk\u00f6z be van kapcsolva \u00e9s csatlakozik a h\u00e1l\u00f3zathoz. Ha nem siker\u00fcl csatlakozni, pr\u00f3b\u00e1lja meg \u00fajraind\u00edtani az eszk\u00f6zt."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "Az eszk\u00f6z m\u00e1r konfigur\u00e1lva van",
+            "cannot_connect": "Nem siker\u00fclt csatlakozni a Russound eszk\u00f6zh\u00f6z. K\u00e9rj\u00fck, gy\u0151z\u0151dj\u00f6n meg arr\u00f3l, hogy az eszk\u00f6z be van kapcsolva \u00e9s csatlakozik a h\u00e1l\u00f3zathoz. Ha nem siker\u00fcl csatlakozni, pr\u00f3b\u00e1lja meg \u00fajraind\u00edtani az eszk\u00f6zt.",
+            "reconfigure_successful": "Az \u00fajrakonfigur\u00e1l\u00e1s sikeres volt",
+            "wrong_device": "Ez a Russound vez\u00e9rl\u0151 nem egyezik a megl\u00e9v\u0151 eszk\u00f6zazonos\u00edt\u00f3val. K\u00e9rj\u00fck, gy\u0151z\u0151dj\u00f6n meg arr\u00f3l, hogy a helyes IP-c\u00edmet adta meg."
+        },
+        "error": {
+            "cannot_connect": "Nem siker\u00fclt csatlakozni a Russound eszk\u00f6zh\u00f6z. K\u00e9rj\u00fck, gy\u0151z\u0151dj\u00f6n meg arr\u00f3l, hogy az eszk\u00f6z be van kapcsolva \u00e9s csatlakozik a h\u00e1l\u00f3zathoz. Ha nem siker\u00fcl csatlakozni, pr\u00f3b\u00e1lja meg \u00fajraind\u00edtani az eszk\u00f6zt."
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "Szeretn\u00e9 be\u00e1ll\u00edtani a(z) {name} eszk\u00f6zt?"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "Hoszt",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "A Russound vez\u00e9rl\u0151 IP-c\u00edme.",
+                    "port": "A Russound vez\u00e9rl\u0151 portja."
+                },
+                "description": "Konfigur\u00e1lja \u00fajra a Russound vez\u00e9rl\u0151t."
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "\u00c1tviteli sebess\u00e9g",
+                    "device": "Eszk\u00f6z"
+                },
+                "data_description": {
+                    "baudrate": "A soros kapcsolat kommunik\u00e1ci\u00f3s sebess\u00e9ge.",
+                    "device": "V\u00e1lassza ki az eszk\u00f6zh\u00f6z csatlakoztatott soros portot."
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "Hoszt",
+                    "name": "Elnevez\u00e9s",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "A Russound vez\u00e9rl\u0151 IP-c\u00edme.",
+                    "port": "A Russound vez\u00e9rl\u0151 portja."
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "Kapcsolat t\u00edpusa"
+                },
+                "data_description": {
+                    "type": "V\u00e1lassza ki, hogyan csatlakozik a Russound vez\u00e9rl\u0151je."
+                },
+                "description": "V\u00e1lassza ki, hogyan csatlakozik a vez\u00e9rl\u0151. Minden Russound RIO eszk\u00f6z t\u00e1mogatja a TCP/IP kapcsolatot. N\u00e9h\u00e1ny r\u00e9gebbi vez\u00e9rl\u0151 stabilit\u00e1s \u00e9rdek\u00e9ben USB-soros \u00e1talak\u00edt\u00f3n kereszt\u00fcl is csatlakoztathat\u00f3, ha a soros port Russound RIO-ra van konfigur\u00e1lva."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Balance"
+            },
+            "bass": {
+                "name": "M\u00e9lyhang"
+            },
+            "treble": {
+                "name": "Magashang"
+            },
+            "turn_on_volume": {
+                "name": "Bekapcsol\u00e1skori hanger\u0151"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "Party m\u00f3d",
+                "state": {
+                    "master": "Vezet\u0151",
+                    "off": "Ki",
+                    "on": "Be"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Hanger\u0151kiemel\u00e9s"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "Hiba t\u00f6rt\u00e9nt a(z) {function_name} v\u00e9grehajt\u00e1sa sor\u00e1n a(z) {entity_id} entit\u00e1son"
+        },
+        "entry_cannot_connect": {
+            "message": "Hiba t\u00f6rt\u00e9nt a csatlakoz\u00e1s sor\u00e1n a(z) {host}:{port} c\u00edmhez"
+        },
+        "missing_preset": {
+            "message": "A megadott el\u0151be\u00e1ll\u00edt\u00e1s nem \u00e9rhet\u0151 el ehhez a forr\u00e1shoz: {preset_id}"
+        },
+        "preset_non_integer": {
+            "message": "Az el\u0151be\u00e1ll\u00edt\u00e1snak eg\u00e9sz sz\u00e1mnak kell lennie, kapot \u00e9rt\u00e9k: {preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Nem t\u00e1mogatott m\u00e9diat\u00edpus a Russound z\u00f3n\u00e1hoz: {media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "Z\u00f3naforr\u00e1sok kiz\u00e1r\u00e1sa"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "Ha enged\u00e9lyezve van, a Home Assistant elrejti az egy z\u00f3n\u00e1hoz letiltott forr\u00e1sokat az adott z\u00f3na forr\u00e1slist\u00e1j\u00e1b\u00f3l."
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "Soros/USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}

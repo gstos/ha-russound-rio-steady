@@ -1,0 +1,130 @@
+{
+    "common": {
+        "error_cannot_connect": "\u00c9chec de la connexion \u00e0 l'appareil Russound. Veuillez vous assurer que l'appareil est allum\u00e9 et connect\u00e9 au r\u00e9seau. Essayez d'\u00e9teindre puis de rallumer l'appareil s'il ne se connecte pas."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "L'appareil est d\u00e9j\u00e0 configur\u00e9",
+            "cannot_connect": "\u00c9chec de la connexion \u00e0 l'appareil Russound. Veuillez vous assurer que l'appareil est allum\u00e9 et connect\u00e9 au r\u00e9seau. Essayez d'\u00e9teindre puis de rallumer l'appareil s'il ne se connecte pas.",
+            "reconfigure_successful": "La reconfiguration a r\u00e9ussi",
+            "wrong_device": "Ce contr\u00f4leur Russound ne correspond pas \u00e0 l'identifiant d'appareil existant. Veuillez vous assurer d'avoir saisi la bonne adresse IP."
+        },
+        "error": {
+            "cannot_connect": "\u00c9chec de la connexion \u00e0 l'appareil Russound. Veuillez vous assurer que l'appareil est allum\u00e9 et connect\u00e9 au r\u00e9seau. Essayez d'\u00e9teindre puis de rallumer l'appareil s'il ne se connecte pas."
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "Voulez-vous configurer {name}\u00a0?"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "H\u00f4te",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "L'adresse IP du contr\u00f4leur Russound.",
+                    "port": "Le port du contr\u00f4leur Russound."
+                },
+                "description": "Reconfigurez votre contr\u00f4leur Russound."
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "D\u00e9bit en bauds",
+                    "device": "Appareil"
+                },
+                "data_description": {
+                    "baudrate": "La vitesse de communication de la connexion s\u00e9rie.",
+                    "device": "S\u00e9lectionnez le port s\u00e9rie connect\u00e9 \u00e0 votre appareil."
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "H\u00f4te",
+                    "name": "Nom",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "L'adresse IP du contr\u00f4leur Russound.",
+                    "port": "Le port du contr\u00f4leur Russound."
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "Type de connexion"
+                },
+                "data_description": {
+                    "type": "S\u00e9lectionnez le mode de connexion de votre contr\u00f4leur Russound."
+                },
+                "description": "Choisissez le mode de connexion de votre contr\u00f4leur. Tous les appareils Russound RIO prennent en charge la connexion via TCP/IP. Certains contr\u00f4leurs plus anciens peuvent \u00eatre connect\u00e9s \u00e0 l'aide de contr\u00f4leurs USB-s\u00e9rie pour plus de stabilit\u00e9 si le port s\u00e9rie a \u00e9t\u00e9 configur\u00e9 pour Russound RIO."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Balance"
+            },
+            "bass": {
+                "name": "Basses"
+            },
+            "treble": {
+                "name": "Aigus"
+            },
+            "turn_on_volume": {
+                "name": "Volume \u00e0 l'allumage"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "Mode festif",
+                "state": {
+                    "master": "Principal",
+                    "off": "D\u00e9sactiv\u00e9",
+                    "on": "Activ\u00e9"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Loudness"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "Erreur lors de l'ex\u00e9cution de {function_name} sur l'entit\u00e9 {entity_id}"
+        },
+        "entry_cannot_connect": {
+            "message": "Erreur lors de la connexion \u00e0 {host}:{port}"
+        },
+        "missing_preset": {
+            "message": "Le pr\u00e9r\u00e9glage sp\u00e9cifi\u00e9 n'est pas disponible pour cette source\u00a0: {preset_id}"
+        },
+        "preset_non_integer": {
+            "message": "Le pr\u00e9r\u00e9glage doit \u00eatre un entier, valeur re\u00e7ue\u00a0: {preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Type de m\u00e9dia non pris en charge pour la zone Russound\u00a0: {media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "Exclusion de sources par zone"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "Lorsque cette option est activ\u00e9e, Home Assistant masque les sources d\u00e9sactiv\u00e9es pour une zone de la liste des sources de cette zone."
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "S\u00e9rie/USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}

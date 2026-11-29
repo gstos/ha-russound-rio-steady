@@ -1,0 +1,54 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Gailua dagoeneko konfiguratuta dago",
+            "reconfigure_successful": "Birkonfigurazioa arrakastatsua izan da"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "host": "Ostalari",
+                    "port": "Ataka"
+                },
+                "data_description": {
+                    "host": "Zure Russound kontrolatzailearen IP helbidea."
+                }
+            },
+            "serial": {
+                "data": {
+                    "device": "Gailua"
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "Ostalari",
+                    "name": "Izena",
+                    "port": "Ataka"
+                },
+                "data_description": {
+                    "host": "Zure Russound kontrolatzailearen IP helbidea."
+                }
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Balantzea"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "state": {
+                    "off": "Itzalita",
+                    "on": "Piztuta"
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "Errorea {entity_id} entitatearen {function_name} exekutatzerakoan"
+        }
+    }
+}

@@ -1,0 +1,130 @@
+{
+    "common": {
+        "error_cannot_connect": "Russound cihaz\u0131na ba\u011flan\u0131lamad\u0131. L\u00fctfen cihaz\u0131n a\u00e7\u0131k oldu\u011fundan ve a\u011fa ba\u011fl\u0131 oldu\u011fundan emin olun. Ba\u011flanm\u0131yorsa cihaz\u0131 kapat\u0131p a\u00e7may\u0131 deneyin."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "Cihaz zaten yap\u0131land\u0131r\u0131lm\u0131\u015f",
+            "cannot_connect": "Russound cihaz\u0131na ba\u011flan\u0131lamad\u0131. L\u00fctfen cihaz\u0131n a\u00e7\u0131k oldu\u011fundan ve a\u011fa ba\u011fl\u0131 oldu\u011fundan emin olun. Ba\u011flanm\u0131yorsa cihaz\u0131 kapat\u0131p a\u00e7may\u0131 deneyin.",
+            "reconfigure_successful": "Yeniden yap\u0131land\u0131rma ba\u015far\u0131l\u0131 oldu",
+            "wrong_device": "Bu Russound denetleyicisi mevcut cihaz kimli\u011fiyle e\u015fle\u015fmiyor. L\u00fctfen do\u011fru IP adresini girdi\u011finizden emin olun."
+        },
+        "error": {
+            "cannot_connect": "Russound cihaz\u0131na ba\u011flan\u0131lamad\u0131. L\u00fctfen cihaz\u0131n a\u00e7\u0131k oldu\u011fundan ve a\u011fa ba\u011fl\u0131 oldu\u011fundan emin olun. Ba\u011flanm\u0131yorsa cihaz\u0131 kapat\u0131p a\u00e7may\u0131 deneyin."
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "{name} kurulumunu yapmak istiyor musunuz?"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "Sunucu",
+                    "port": "Ba\u011flant\u0131 Noktas\u0131"
+                },
+                "data_description": {
+                    "host": "Russound denetleyicisinin IP adresi.",
+                    "port": "Russound denetleyicisinin ba\u011flant\u0131 noktas\u0131."
+                },
+                "description": "Russound kontrol cihaz\u0131n\u0131z\u0131 yeniden yap\u0131land\u0131r\u0131n."
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "Baud h\u0131z\u0131",
+                    "device": "Cihaz"
+                },
+                "data_description": {
+                    "baudrate": "Seri ba\u011flant\u0131n\u0131n ileti\u015fim h\u0131z\u0131.",
+                    "device": "Cihaz\u0131n\u0131za ba\u011fl\u0131 seri ba\u011flant\u0131 noktas\u0131n\u0131 se\u00e7in."
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "Sunucu",
+                    "name": "Ad",
+                    "port": "Ba\u011flant\u0131 Noktas\u0131"
+                },
+                "data_description": {
+                    "host": "Russound denetleyicisinin IP adresi.",
+                    "port": "Russound denetleyicisinin ba\u011flant\u0131 noktas\u0131."
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "Ba\u011flant\u0131 t\u00fcr\u00fc"
+                },
+                "data_description": {
+                    "type": "Russound kontrol cihaz\u0131n\u0131z\u0131n nas\u0131l ba\u011fland\u0131\u011f\u0131n\u0131 se\u00e7in."
+                },
+                "description": "Kontrol cihaz\u0131n\u0131z\u0131n nas\u0131l ba\u011flanaca\u011f\u0131n\u0131 se\u00e7in. T\u00fcm Russound RIO cihazlar\u0131 TCP/IP \u00fczerinden ba\u011flant\u0131y\u0131 destekler. Baz\u0131 eski kontrol\u00f6rler, seri port Russound RIO i\u00e7in yap\u0131land\u0131r\u0131lm\u0131\u015fsa, stabilite i\u00e7in USB-seri kontrol\u00f6rler kullan\u0131larak ba\u011flanabilir."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Denge"
+            },
+            "bass": {
+                "name": "Bas"
+            },
+            "treble": {
+                "name": "Tiz"
+            },
+            "turn_on_volume": {
+                "name": "A\u00e7ma sesi"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "Parti modu",
+                "state": {
+                    "master": "Lider",
+                    "off": "Kapal\u0131",
+                    "on": "A\u00e7\u0131k"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Ses Y\u00fcksekli\u011fi"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "{function_name} \u00f6\u011fesinin {entity_id} varl\u0131\u011f\u0131nda y\u00fcr\u00fct\u00fclmesinde hata olu\u015ftu"
+        },
+        "entry_cannot_connect": {
+            "message": "{host} : {port} a ba\u011flan\u0131rken hata olu\u015ftu"
+        },
+        "missing_preset": {
+            "message": "Belirtilen \u00f6n ayar bu kaynak i\u00e7in kullan\u0131lamaz: {preset_id}"
+        },
+        "preset_non_integer": {
+            "message": "\u00d6n ayar bir tam say\u0131 olmal\u0131, al\u0131nd\u0131: {preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Russound b\u00f6lgesi i\u00e7in desteklenmeyen medya t\u00fcr\u00fc: {media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "B\u00f6lge kaynakl\u0131 d\u0131\u015flama"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "Bu \u00f6zellik etkinle\u015ftirildi\u011finde, Home Assistant bir b\u00f6lge i\u00e7in devre d\u0131\u015f\u0131 b\u0131rak\u0131lm\u0131\u015f kaynaklar\u0131 o b\u00f6lgenin kaynak listesinden gizler."
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "Seri/USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}

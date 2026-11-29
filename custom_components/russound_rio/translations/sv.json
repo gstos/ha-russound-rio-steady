@@ -1,0 +1,130 @@
+{
+    "common": {
+        "error_cannot_connect": "Det gick inte att ansluta till Russound-enheten. Se till att enheten \u00e4r p\u00e5slagen och ansluten till n\u00e4tverket. Prova att sl\u00e5 p\u00e5 enheten om den inte ansluts."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "Enheten \u00e4r redan konfigurerad",
+            "cannot_connect": "Det gick inte att ansluta till Russound-enheten. Se till att enheten \u00e4r p\u00e5slagen och ansluten till n\u00e4tverket. Prova att sl\u00e5 p\u00e5 enheten om den inte ansluts.",
+            "reconfigure_successful": "Omkonfigureringen lyckades",
+            "wrong_device": "Den h\u00e4r Russound-kontrollern matchar inte det befintliga enhets-ID:t. Kontrollera att du har angett r\u00e4tt IP-adress."
+        },
+        "error": {
+            "cannot_connect": "Det gick inte att ansluta till Russound-enheten. Se till att enheten \u00e4r p\u00e5slagen och ansluten till n\u00e4tverket. Prova att sl\u00e5 p\u00e5 enheten om den inte ansluts."
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "Vill du konfigurera {name}?"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "V\u00e4rd",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "IP-adressen f\u00f6r Russound-kontrollern.",
+                    "port": "Porten p\u00e5 Russound-kontrollern."
+                },
+                "description": "Konfigurera om din Russound-kontroller."
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "Baudfrekvens",
+                    "device": "Enhet"
+                },
+                "data_description": {
+                    "baudrate": "\u00d6verf\u00f6ringshastigheten f\u00f6r den seriella anslutningen.",
+                    "device": "V\u00e4lj den seriella port som \u00e4r ansluten till din enhet."
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "V\u00e4rd",
+                    "name": "Namn",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "IP-adressen f\u00f6r Russound-kontrollern.",
+                    "port": "Porten p\u00e5 Russound-kontrollern."
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "Anslutningstyp"
+                },
+                "data_description": {
+                    "type": "V\u00e4lj hur din Russound-kontroller \u00e4r ansluten."
+                },
+                "description": "V\u00e4lj hur din kontroller \u00e4r ansluten. Alla Russound RIO-enheter st\u00f6der anslutning \u00f6ver TCP/IP. Vissa \u00e4ldre kontroller kan anslutas med USB-till-seriell-kontroller f\u00f6r stabilitet om serieporten har konfigurerats f\u00f6r Russound RIO."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Balans"
+            },
+            "bass": {
+                "name": "Bas"
+            },
+            "treble": {
+                "name": "Diskant"
+            },
+            "turn_on_volume": {
+                "name": "Volym vid p\u00e5slag"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "Partyl\u00e4ge",
+                "state": {
+                    "master": "Ledare",
+                    "off": "Av",
+                    "on": "P\u00e5"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Ljudstyrka"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "Fel vid k\u00f6rning {function_name} p\u00e5 entitet {entity_id}"
+        },
+        "entry_cannot_connect": {
+            "message": "Fel vid anslutning till {host}:{port}"
+        },
+        "missing_preset": {
+            "message": "Den angivna f\u00f6rinst\u00e4llningen \u00e4r inte tillg\u00e4nglig f\u00f6r den h\u00e4r k\u00e4llan: {preset_id}"
+        },
+        "preset_non_integer": {
+            "message": "F\u00f6rinst\u00e4llningen m\u00e5ste vara ett heltal, fick: {preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Medietyp som inte st\u00f6ds f\u00f6r Russound-zon: {media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "Undantag fr\u00e5n zonk\u00e4llor"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "N\u00e4r Home Assistant \u00e4r aktiverat d\u00f6ljer den k\u00e4llor som \u00e4r inaktiverade f\u00f6r en zon fr\u00e5n k\u00e4llistan f\u00f6r den zonen."
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "Seriell/USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}

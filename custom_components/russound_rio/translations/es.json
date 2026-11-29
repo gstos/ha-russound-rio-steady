@@ -1,0 +1,130 @@
+{
+    "common": {
+        "error_cannot_connect": "No se pudo conectar con el dispositivo Russound. Por favor, aseg\u00farate de que el dispositivo est\u00e9 encendido y conectado a la red. Intenta apagar y encender el dispositivo si no se conecta."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "El dispositivo ya est\u00e1 configurado",
+            "cannot_connect": "No se pudo conectar con el dispositivo Russound. Por favor, aseg\u00farate de que el dispositivo est\u00e9 encendido y conectado a la red. Intenta apagar y encender el dispositivo si no se conecta.",
+            "reconfigure_successful": "Se volvi\u00f3 a configurar correctamente",
+            "wrong_device": "Este controlador Russound no coincide con el ID del dispositivo existente. Por favor, aseg\u00farate de haber introducido la direcci\u00f3n IP correcta."
+        },
+        "error": {
+            "cannot_connect": "No se pudo conectar con el dispositivo Russound. Por favor, aseg\u00farate de que el dispositivo est\u00e9 encendido y conectado a la red. Intenta apagar y encender el dispositivo si no se conecta."
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "\u00bfQuieres configurar {name}?"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "Host",
+                    "port": "Puerto"
+                },
+                "data_description": {
+                    "host": "La direcci\u00f3n IP del controlador Russound.",
+                    "port": "El puerto del controlador Russound."
+                },
+                "description": "Volver a configurar tu controlador Russound."
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "Tasa de baudios",
+                    "device": "Dispositivo"
+                },
+                "data_description": {
+                    "baudrate": "La velocidad de comunicaci\u00f3n de la conexi\u00f3n serie.",
+                    "device": "Selecciona el puerto serie conectado a tu dispositivo."
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "Host",
+                    "name": "Nombre",
+                    "port": "Puerto"
+                },
+                "data_description": {
+                    "host": "La direcci\u00f3n IP del controlador Russound.",
+                    "port": "El puerto del controlador Russound."
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "Tipo de conexi\u00f3n"
+                },
+                "data_description": {
+                    "type": "Selecciona c\u00f3mo est\u00e1 conectado tu controlador Russound."
+                },
+                "description": "Elige c\u00f3mo se conecta tu controlador. Todos los dispositivos Russound RIO admiten conexi\u00f3n TCP/IP. Algunos controladores m\u00e1s antiguos pueden conectarse mediante adaptadores USB a serie para mayor estabilidad, siempre que el puerto serie est\u00e9 configurado para Russound RIO."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Balance"
+            },
+            "bass": {
+                "name": "Bajos"
+            },
+            "treble": {
+                "name": "Agudos"
+            },
+            "turn_on_volume": {
+                "name": "Encender el volumen"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "Modo fiesta",
+                "state": {
+                    "master": "L\u00edder",
+                    "off": "Apagado",
+                    "on": "Encendido"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Volumen"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "Error al ejecutar {function_name} en la entidad {entity_id}"
+        },
+        "entry_cannot_connect": {
+            "message": "Error al conectar con {host}:{port}"
+        },
+        "missing_preset": {
+            "message": "El ajuste preestablecido especificado no est\u00e1 disponible para esta fuente: {preset_id}"
+        },
+        "preset_non_integer": {
+            "message": "El ajuste preestablecido debe ser un n\u00famero entero, se obtuvo: {preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Tipo de medio no compatible con la zona Russound: {media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "Exclusi\u00f3n de fuente de zona"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "Cuando est\u00e1 activado, Home Assistant oculta de la lista de fuentes de una zona aquellas fuentes que est\u00e1n deshabilitadas para esa zona."
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "Serie/USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}

@@ -1,0 +1,130 @@
+{
+    "common": {
+        "error_cannot_connect": "Nepodarilo sa pripoji\u0165 k zariadeniu Russound. Skontrolujte, \u010di je zariadenie zapnut\u00e9 a pripojen\u00e9 k sieti. Ak sa zariadenie nepripoj\u00ed, sk\u00faste ho vypn\u00fa\u0165."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "Zariadenie u\u017e je nakonfigurovan\u00e9",
+            "cannot_connect": "Nepodarilo sa pripoji\u0165 k zariadeniu Russound. Skontrolujte, \u010di je zariadenie zapnut\u00e9 a pripojen\u00e9 k sieti. Ak sa zariadenie nepripoj\u00ed, sk\u00faste ho vypn\u00fa\u0165.",
+            "reconfigure_successful": "Rekonfigur\u00e1cia bola \u00faspe\u0161n\u00e1",
+            "wrong_device": "Tento ovl\u00e1da\u010d Russound nezodpoved\u00e1 existuj\u00facemu ID zariadenia. Skontrolujte, \u010di ste zadali spr\u00e1vnu IP adresu."
+        },
+        "error": {
+            "cannot_connect": "Nepodarilo sa pripoji\u0165 k zariadeniu Russound. Skontrolujte, \u010di je zariadenie zapnut\u00e9 a pripojen\u00e9 k sieti. Ak sa zariadenie nepripoj\u00ed, sk\u00faste ho vypn\u00fa\u0165."
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "Chcete nastavi\u0165 {name}?"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "Hostite\u013e",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "IP adresa ovl\u00e1da\u010da Russound.",
+                    "port": "Port ovl\u00e1da\u010da Russound."
+                },
+                "description": "Znovu nakonfigurujte ovl\u00e1da\u010d Russound."
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "Prenosov\u00e1 r\u00fdchlos\u0165",
+                    "device": "Zariadenie"
+                },
+                "data_description": {
+                    "baudrate": "Komunika\u010dn\u00e1 r\u00fdchlos\u0165 s\u00e9riov\u00e9ho pripojenia.",
+                    "device": "Vyberte s\u00e9riov\u00fd port pripojen\u00fd k zariadeniu."
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "Hostite\u013e",
+                    "name": "N\u00e1zov",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "IP adresa ovl\u00e1da\u010da Russound.",
+                    "port": "Port ovl\u00e1da\u010da Russound."
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "Typ pripojenia"
+                },
+                "data_description": {
+                    "type": "Vyberte sp\u00f4sob pripojenia ovl\u00e1da\u010da Russound."
+                },
+                "description": "Vyberte sp\u00f4sob pripojenia ovl\u00e1da\u010da. V\u0161etky zariadenia Russound RIO podporuj\u00fa pripojenie cez TCP/IP. Niektor\u00e9 star\u0161ie kontrol\u00e9ry m\u00f4\u017eu by\u0165 pripojen\u00e9 pomocou USB-s\u00e9riov\u00fdch kontrol\u00e9rov kv\u00f4li stabilite, ak bol s\u00e9riov\u00fd port nakonfigurovan\u00fd pre Russound RIO."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Vyv\u00e1\u017eenie"
+            },
+            "bass": {
+                "name": "Basy"
+            },
+            "treble": {
+                "name": "V\u00fd\u0161ky"
+            },
+            "turn_on_volume": {
+                "name": "Hlasitos\u0165 pri zapnut\u00ed"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "P\u00e1rty re\u017eim",
+                "state": {
+                    "master": "L\u00edder",
+                    "off": "Neakt\u00edvny",
+                    "on": "Akt\u00edvny"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Hlasitos\u0165"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "Chyba pri vykon\u00e1van\u00ed {function_name} na entite {entity_id}"
+        },
+        "entry_cannot_connect": {
+            "message": "Chyba pri prip\u00e1jan\u00ed k {host}:{port}"
+        },
+        "missing_preset": {
+            "message": "Zadan\u00e1 predvo\u013eba nie je pre tento zdroj k dispoz\u00edcii: {preset_id}"
+        },
+        "preset_non_integer": {
+            "message": "Predvo\u013eba mus\u00ed by\u0165 cel\u00e9 \u010d\u00edslo, z\u00edskan\u00e9: {preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Nepodporovan\u00fd typ m\u00e9dia pre z\u00f3nu Russound: {media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "Vyl\u00fa\u010denie zdroja z\u00f3ny"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "Ak je t\u00e1to funkcia zapnut\u00e1, Home Assistant skryje zdroje, ktor\u00e9 s\u00fa pre dan\u00fa z\u00f3nu deaktivovan\u00e9, zo zoznamu zdrojov pre t\u00fato z\u00f3nu."
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "Serial/USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}

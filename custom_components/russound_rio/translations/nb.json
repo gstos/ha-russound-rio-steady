@@ -1,0 +1,26 @@
+{
+    "config": {
+        "step": {
+            "serial": {
+                "data": {
+                    "device": "Enhet"
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "Vert",
+                    "name": "Navn"
+                }
+            }
+        }
+    },
+    "entity": {
+        "select": {
+            "party_mode": {
+                "state": {
+                    "off": "Av"
+                }
+            }
+        }
+    }
+}

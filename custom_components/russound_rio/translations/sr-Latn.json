@@ -1,0 +1,130 @@
+{
+    "common": {
+        "error_cannot_connect": "Povezivanje sa Russound ure\u0111ajem nije uspelo. Proverite da li je ure\u0111aj uklju\u010den i povezan na mre\u017eu. Ako se ne povezuje, poku\u0161ajte da ga ponovo pokrenete."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "Ure\u0111aj je ve\u0107 pode\u0161en",
+            "cannot_connect": "Povezivanje sa Russound ure\u0111ajem nije uspelo. Proverite da li je ure\u0111aj uklju\u010den i povezan na mre\u017eu. Ako se ne povezuje, poku\u0161ajte da ga ponovo pokrenete.",
+            "reconfigure_successful": "Ponovno pode\u0161avanje je uspe\u0161no",
+            "wrong_device": "Ovaj Russound kontroler se ne podudara sa postoje\u0107im ID\u2011om ure\u0111aja. Proverite da li ste uneli ispravnu IP adresu."
+        },
+        "error": {
+            "cannot_connect": "Povezivanje sa Russound ure\u0111ajem nije uspelo. Proverite da li je ure\u0111aj uklju\u010den i povezan na mre\u017eu. Ako se ne povezuje, poku\u0161ajte da ga ponovo pokrenete."
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "\u017delite li da podesite {name}?"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "Adresa hosta",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "IP adresa Russound kontrolera.",
+                    "port": "Port Russound kontrolera."
+                },
+                "description": "Ponovo konfiguri\u0161ite va\u0161 Russound kontroler."
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "Bodovna brzina",
+                    "device": "Ure\u0111aj"
+                },
+                "data_description": {
+                    "baudrate": "Brzina komunikacije serijske veze.",
+                    "device": "Izaberite serijski port povezan sa va\u0161im ure\u0111ajem."
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "Adresa hosta",
+                    "name": "Naziv",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "IP adresa Russound kontrolera.",
+                    "port": "Port Russound kontrolera."
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "Tip veze"
+                },
+                "data_description": {
+                    "type": "Izaberite na\u010din na koji je va\u0161 Russound kontroler povezan."
+                },
+                "description": "Izaberite na\u010din na koji je va\u0161 kontroler povezan. Svi Russound RIO ure\u0111aji podr\u017eavaju povezivanje preko TCP/IP protokola. Neki stariji kontroleri se mogu povezati pomo\u0107u USB-to-serial adaptera radi stabilnosti, pod uslovom da je serijski port konfigurisan za Russound RIO."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Balans"
+            },
+            "bass": {
+                "name": "Niski tonovi"
+            },
+            "treble": {
+                "name": "Visoki tonovi"
+            },
+            "turn_on_volume": {
+                "name": "Ja\u010dina zvuka pri uklju\u010divanju"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "Re\u017eim zabave",
+                "state": {
+                    "master": "Glavna zona",
+                    "off": "Isklju\u010deno",
+                    "on": "Uklju\u010deno"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Dinami\u010dka korekcija"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "Gre\u0161ka pri izvr\u0161avanju funkcije {function_name} na entitetu {entity_id}"
+        },
+        "entry_cannot_connect": {
+            "message": "Gre\u0161ka prilikom povezivanja na {host}:{port}"
+        },
+        "missing_preset": {
+            "message": "Navedena memorija nije dostupna za ovaj izvor: {preset_id}"
+        },
+        "preset_non_integer": {
+            "message": "Memorija mora biti ceo broj, dobijeno: {preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Nepodr\u017ean tip medija za Russound zonu: {media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "Isklju\u010divanje izvora zone"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "Kada je omogu\u0107eno, Home Assistant krije izvore koji su onemogu\u0107eni za odre\u0111enu zonu sa liste izvora za tu zonu."
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "Serijski port / USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}

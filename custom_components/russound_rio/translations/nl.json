@@ -1,0 +1,47 @@
+{
+    "common": {
+        "error_cannot_connect": "Verbinding met Russound-apparaat mislukt. Controleer of het apparaat is ingeschakeld en verbonden met het netwerk. Probeer het apparaat te herstarten als het geen verbinding maakt."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "Apparaat is al geconfigureerd",
+            "cannot_connect": "Verbinding met Russound-apparaat mislukt. Controleer of het apparaat is ingeschakeld en verbonden met het netwerk. Probeer het apparaat te herstarten als het geen verbinding maakt.",
+            "reconfigure_successful": "De herconfiguratie is gelukt",
+            "wrong_device": "Deze Russound-controller komt niet overeen met de bestaande apparaat-ID. Controleer of je het juiste IP-adres heeft ingevoerd."
+        },
+        "error": {
+            "cannot_connect": "Verbinding met Russound-apparaat mislukt. Controleer of het apparaat is ingeschakeld en verbonden met het netwerk. Probeer het apparaat te herstarten als het geen verbinding maakt."
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "host": "Host",
+                    "port": "Poort"
+                },
+                "description": "Configureer je Russound-controller opnieuw."
+            },
+            "tcp": {
+                "data": {
+                    "host": "Host",
+                    "name": "Naam",
+                    "port": "Poort"
+                }
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "bass": {
+                "name": "Bas"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "state": {
+                    "off": "Uit",
+                    "on": "Aan"
+                }
+            }
+        }
+    }
+}

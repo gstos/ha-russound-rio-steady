@@ -1,0 +1,48 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Il dispositivo \u00e8 gi\u00e0 configurato"
+        },
+        "step": {
+            "reconfigure": {
+                "data": {
+                    "host": "Host",
+                    "port": "Porta"
+                }
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Bilanciamento"
+            },
+            "bass": {
+                "name": "Bassi"
+            },
+            "treble": {
+                "name": "Alti"
+            },
+            "turn_on_volume": {
+                "name": "Volume di accensione"
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Loudness"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "Esclusione dell\u2019origine della zona"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "Quando abilitata, Home Assistant nasconde dall'elenco delle sorgenti per quella zona le sorgenti disabilitate per una determinata zona."
+                }
+            }
+        }
+    }
+}

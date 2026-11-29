@@ -1,0 +1,17 @@
+Russound RIO (Steady) for Home Assistant
+
+This project is a modified copy of two upstream works:
+
+1. The Home Assistant "russound_rio" integration
+   (homeassistant/components/russound_rio, Home Assistant 2026.11.3)
+   Copyright Home Assistant contributors
+   Licensed under the Apache License, Version 2.0 (see LICENSE)
+
+2. aiorussound 5.0.2, vendored as custom_components/russound_rio/aiorussound_steady
+   Copyright (c) 2024 Noah Husby
+   Licensed under the MIT License (see aiorussound_steady/LICENSE)
+
+Changes from upstream are described in README.md. The main changes are in
+aiorussound_steady/rio/client.py (connection handling, request matching,
+discovery, reconnect, "Home Assistant is the only controller" mode) and small
+edits to __init__.py, config_flow.py, const.py, entity.py and manifest.json.

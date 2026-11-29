@@ -1,0 +1,130 @@
+{
+    "common": {
+        "error_cannot_connect": "\u7121\u6cd5\u9023\u7dda\u81f3 Russound \u88dd\u7f6e\u3002\u8acb\u78ba\u5b9a\u88dd\u7f6e\u5df2\u7d93\u958b\u6a5f\u4e26\u9023\u7dda\u81f3\u7db2\u8def\uff0c\u5047\u5982\u9084\u662f\u7121\u6cd5\u9023\u7dda\u3001\u8acb\u8a66\u8457\u91cd\u65b0\u555f\u52d5\u88dd\u7f6e\u3002"
+    },
+    "config": {
+        "abort": {
+            "already_configured": "\u88dd\u7f6e\u5df2\u7d93\u8a2d\u5b9a\u5b8c\u6210",
+            "cannot_connect": "\u7121\u6cd5\u9023\u7dda\u81f3 Russound \u88dd\u7f6e\u3002\u8acb\u78ba\u5b9a\u88dd\u7f6e\u5df2\u7d93\u958b\u6a5f\u4e26\u9023\u7dda\u81f3\u7db2\u8def\uff0c\u5047\u5982\u9084\u662f\u7121\u6cd5\u9023\u7dda\u3001\u8acb\u8a66\u8457\u91cd\u65b0\u555f\u52d5\u88dd\u7f6e\u3002",
+            "reconfigure_successful": "\u91cd\u65b0\u8a2d\u5b9a\u6210\u529f",
+            "wrong_device": "\u6b64 Russound \u63a7\u5236\u5668\u8207\u65e2\u6709\u88dd\u7f6e ID \u4e0d\u7b26\u3002\u8acb\u78ba\u8a8d\u5df2\u7d93\u8f38\u5165\u6b63\u78ba\u7684 IP \u4f4d\u5740\u3002"
+        },
+        "error": {
+            "cannot_connect": "\u7121\u6cd5\u9023\u7dda\u81f3 Russound \u88dd\u7f6e\u3002\u8acb\u78ba\u5b9a\u88dd\u7f6e\u5df2\u7d93\u958b\u6a5f\u4e26\u9023\u7dda\u81f3\u7db2\u8def\uff0c\u5047\u5982\u9084\u662f\u7121\u6cd5\u9023\u7dda\u3001\u8acb\u8a66\u8457\u91cd\u65b0\u555f\u52d5\u88dd\u7f6e\u3002"
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "\u662f\u5426\u8981\u8a2d\u5b9a {name}\uff1f"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "\u4e3b\u6a5f\u7aef",
+                    "port": "\u901a\u8a0a\u57e0"
+                },
+                "data_description": {
+                    "host": "Russound \u63a7\u5236\u5668\u7684 IP \u4f4d\u5740\u3002",
+                    "port": "Russound \u63a7\u5236\u5668\u7684\u901a\u8a0a\u57e0\u3002"
+                },
+                "description": "\u91cd\u65b0\u8a2d\u5b9a Russound \u63a7\u5236\u5668"
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "\u9b91\u7387",
+                    "device": "\u88dd\u7f6e"
+                },
+                "data_description": {
+                    "baudrate": "\u5e8f\u5217\u9023\u7dda\u901a\u8a0a\u901f\u5ea6\u3002",
+                    "device": "\u9078\u64c7\u9023\u7dda\u81f3\u88dd\u7f6e\u7684\u5e8f\u5217\u57e0\u3002"
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "\u4e3b\u6a5f\u7aef",
+                    "name": "\u540d\u7a31",
+                    "port": "\u901a\u8a0a\u57e0"
+                },
+                "data_description": {
+                    "host": "Russound \u63a7\u5236\u5668\u7684 IP \u4f4d\u5740\u3002",
+                    "port": "Russound \u63a7\u5236\u5668\u7684\u901a\u8a0a\u57e0\u3002"
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "\u9023\u7dda\u985e\u578b"
+                },
+                "data_description": {
+                    "type": "\u9078\u64c7 Russound \u63a7\u5236\u5668\u7684\u9023\u7dda\u65b9\u5f0f\u3002"
+                },
+                "description": "\u9078\u64c7\u63a7\u5236\u5668\u7684\u9023\u7dda\u65b9\u5f0f\u3002\u6240\u6709 Russound RIO \u88dd\u7f6e\u5747\u652f\u63f4\u900f\u904e TCP/IP \u9023\u63a5\u3002\u5982\u679c\u5e8f\u5217\u57e0\u5df2\u8a2d\u5b9a\u70ba Russound RIO\uff0c\u90e8\u5206\u8f03\u820a\u7684\u63a7\u5236\u5668\u53ef\u4f7f\u7528 USB \u8f49\u5e8f\u5217\u57e0\u63a7\u5236\u5668\u9023\u63a5\uff0c\u4ee5\u63d0\u9ad8\u7a69\u5b9a\u6027\u3002"
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "\u5e73\u8861"
+            },
+            "bass": {
+                "name": "\u4f4e\u97f3"
+            },
+            "treble": {
+                "name": "\u9ad8\u97f3"
+            },
+            "turn_on_volume": {
+                "name": "\u958b\u6a5f\u97f3\u91cf"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "\u6d3e\u5c0d\u6a21\u5f0f",
+                "state": {
+                    "master": "\u4e3b\u63a7",
+                    "off": "\u95dc\u9589",
+                    "on": "\u958b\u555f"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "\u97ff\u5ea6"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "\u65bc\u5be6\u9ad4 {entity_id} \u4e0a\u57f7\u884c {function_name} \u6642\u767c\u751f\u932f\u8aa4"
+        },
+        "entry_cannot_connect": {
+            "message": "\u9023\u7dda\u81f3 {host}:{port} \u6642\u767c\u751f\u932f\u8aa4"
+        },
+        "missing_preset": {
+            "message": "\u6307\u5b9a\u7684\u9810\u7f6e\u503c\u4e0d\u9069\u7528\u65bc\u6b64\u4f86\u6e90\uff1a{preset_id}"
+        },
+        "preset_non_integer": {
+            "message": "\u9810\u7f6e\u503c\u5fc5\u9808\u70ba\u6574\u6578\uff0c\u5f97\u5230\uff1a{preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Russound \u5340\u57df\u4e0d\u652f\u63f4\u7684\u5a92\u9ad4\u985e\u578b\uff1a{media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "\u5340\u57df\u4f86\u6e90\u6392\u9664"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "\u555f\u7528\u6642\uff0cHome Assistant \u6703\u5f9e\u8a72\u5340\u57df\u7684\u4f86\u6e90\u5217\u8868\u4e2d\uff0c\u96b1\u85cf\u8a72\u5340\u57df\u5df2\u505c\u7528\u7684\u4f86\u6e90\u3002"
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "\u5e8f\u5217/USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}

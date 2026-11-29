@@ -1,0 +1,130 @@
+{
+    "common": {
+        "error_cannot_connect": "Nepavyko prisijungti prie \u201eRussound\u201c prietaiso. \u012esitikinkite, kad prietaisas \u012fjungtas ir prijungtas prie tinklo. Pabandykite \u012fjungti prietais\u0105, jei jis neprisijungia."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "Prietaisas jau sukonfig\u016bruotas",
+            "cannot_connect": "Nepavyko prisijungti prie \u201eRussound\u201c prietaiso. \u012esitikinkite, kad prietaisas \u012fjungtas ir prijungtas prie tinklo. Pabandykite \u012fjungti prietais\u0105, jei jis neprisijungia.",
+            "reconfigure_successful": "Perkonfig\u016bravimas s\u0117kmingas",
+            "wrong_device": "\u0160is \u201eRussound\u201c valdiklis neatitinka esamo \u012frenginio ID. \u012esitikinkite, kad \u012fved\u0117te teising\u0105 IP adres\u0105."
+        },
+        "error": {
+            "cannot_connect": "Nepavyko prisijungti prie \u201eRussound\u201c prietaiso. \u012esitikinkite, kad prietaisas \u012fjungtas ir prijungtas prie tinklo. Pabandykite \u012fjungti prietais\u0105, jei jis neprisijungia."
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "Ar norite nustatyti {name}?"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "Host",
+                    "port": "Prievadas"
+                },
+                "data_description": {
+                    "host": "Russound valdiklio IP adresas.",
+                    "port": "Russound valdiklio prievadas."
+                },
+                "description": "I\u0161 naujo sukonfig\u016bruokite Russound valdikl\u012f."
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "Perdavimo greitis",
+                    "device": "\u012erenginys"
+                },
+                "data_description": {
+                    "baudrate": "Nuosekliojo ry\u0161io ry\u0161io greitis.",
+                    "device": "Pasirinkite prie j\u016bs\u0173 \u012frenginio prijungt\u0105 nuosekl\u0173j\u012f prievad\u0105."
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "Host",
+                    "name": "Vardas",
+                    "port": "Prievadas"
+                },
+                "data_description": {
+                    "host": "Russound valdiklio IP adresas.",
+                    "port": "Russound valdiklio prievadas."
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "Ry\u0161io tipas"
+                },
+                "data_description": {
+                    "type": "Pasirinkite, kaip prijungtas j\u016bs\u0173 Russound valdiklis."
+                },
+                "description": "Pasirinkite, kaip prijungtas j\u016bs\u0173 valdiklis. Visi Russound RIO \u012frenginiai palaiko ry\u0161\u012f per TCP/IP. Kai kuriuos senesnius valdiklius galima prijungti naudojant USB-nuosekl\u0173j\u012f prievad\u0105, kad b\u016bt\u0173 u\u017etikrintas stabilumas, jei nuoseklusis prievadas sukonfig\u016bruotas Russound RIO."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Balansas"
+            },
+            "bass": {
+                "name": "Bosas"
+            },
+            "treble": {
+                "name": "Auk\u0161tas da\u017enis"
+            },
+            "turn_on_volume": {
+                "name": "\u012ejungimo garsumas"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "Vakar\u0117lio re\u017eimas",
+                "state": {
+                    "master": "Lyderis",
+                    "off": "I\u0161jungta",
+                    "on": "\u012ejungta"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Garsumas"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "Klaida vykdant {function_name} subjekte {entity_id}"
+        },
+        "entry_cannot_connect": {
+            "message": "Klaida jungiantis prie {host}:{port}"
+        },
+        "missing_preset": {
+            "message": "Nurodytas i\u0161ankstinis nustatymas nepasiekiamas \u0161iam \u0161altiniui: {preset_id}"
+        },
+        "preset_non_integer": {
+            "message": "I\u0161ankstinis nustatymas turi b\u016bti sveikasis skai\u010dius, gauta: {preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Nepalaikomas medijos tipas Russound zonai: {media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "Zonos \u0161altinio i\u0161skyrimas"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "Kai \u012fjungta, Home Assistant paslepia zonai i\u0161jungtus \u0161altinius tos zonos \u0161altini\u0173 s\u0105ra\u0161e."
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "Nuoseklusis/USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}

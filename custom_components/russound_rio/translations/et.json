@@ -1,0 +1,130 @@
+{
+    "common": {
+        "error_cannot_connect": "Russoundi seadmega \u00fchendamine eba\u00f5nnestus. Veendu, et seade on sisse l\u00fclitatud ja v\u00f5rku \u00fchendatud. Proovi seadet elektrirattaga s\u00f5ita, kui see ei \u00fchendu."
+    },
+    "config": {
+        "abort": {
+            "already_configured": "Seade on juba h\u00e4\u00e4lestatud",
+            "cannot_connect": "Russoundi seadmega \u00fchendamine eba\u00f5nnestus. Veendu, et seade on sisse l\u00fclitatud ja v\u00f5rku \u00fchendatud. Proovi seadet elektrirattaga s\u00f5ita, kui see ei \u00fchendu.",
+            "reconfigure_successful": "\u00dcmberseadistamine \u00f5nnestus",
+            "wrong_device": "See Russoundi kontroller ei \u00fchti olemasoleva seadme ID-ga. Veendu, et sisestasid \u00f5ige IP-aadressi."
+        },
+        "error": {
+            "cannot_connect": "Russoundi seadmega \u00fchendamine eba\u00f5nnestus. Veendu, et seade on sisse l\u00fclitatud ja v\u00f5rku \u00fchendatud. Proovi seadet elektrirattaga s\u00f5ita, kui see ei \u00fchendu."
+        },
+        "step": {
+            "discovery_confirm": {
+                "description": "Kas seadistada {name} ?"
+            },
+            "reconfigure": {
+                "data": {
+                    "host": "Host",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "Russoundi kontrolleri IP-aadress.",
+                    "port": "Russoundi kontrolleri port."
+                },
+                "description": "Seadista Russoundi kontroller uuesti."
+            },
+            "serial": {
+                "data": {
+                    "baudrate": "Andmeedastuskiirus",
+                    "device": "Seade"
+                },
+                "data_description": {
+                    "baudrate": "Jada\u00fchenduse sidekiirus.",
+                    "device": "Vali oma seadmega \u00fchendatud jadaport."
+                }
+            },
+            "tcp": {
+                "data": {
+                    "host": "Host",
+                    "name": "Nimi",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "Russoundi kontrolleri IP-aadress.",
+                    "port": "Russoundi kontrolleri port."
+                }
+            },
+            "user": {
+                "data": {
+                    "type": "\u00dchenduse t\u00fc\u00fcp"
+                },
+                "data_description": {
+                    "type": "Vali kuidas Russoundi kontroller on \u00fchendatud."
+                },
+                "description": "Vali, kuidas teie kontroller on \u00fchendatud. K\u00f5ik Russound RIO seadmed toetavad \u00fchendust TCP/IP kaudu. M\u00f5ned vanemad kontrollerid saab stabiilsuse tagamiseks \u00fchendada USB-jadapordi kaudu kui jadaport on Russound RIO jaoks konfigureeritud."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "balance": {
+                "name": "Tasakaal"
+            },
+            "bass": {
+                "name": "Bassid"
+            },
+            "treble": {
+                "name": "K\u00f5rged"
+            },
+            "turn_on_volume": {
+                "name": "Sissel\u00fclitamise helitugevus"
+            }
+        },
+        "select": {
+            "party_mode": {
+                "name": "Peore\u017eiim",
+                "state": {
+                    "master": "P\u00f5hiseade",
+                    "off": "V\u00e4ljas",
+                    "on": "Sees"
+                }
+            }
+        },
+        "switch": {
+            "loudness": {
+                "name": "Valjusus"
+            }
+        }
+    },
+    "exceptions": {
+        "command_error": {
+            "message": "T\u00f5rge funktsiooni {function_name} k\u00e4ivitamisel olemis {entity_id}"
+        },
+        "entry_cannot_connect": {
+            "message": "T\u00f5rge \u00fchenduse loomisel {host}:{port}"
+        },
+        "missing_preset": {
+            "message": "M\u00e4\u00e4ratud eelseadistus pole selle allika {preset_id} jaoks saadaval."
+        },
+        "preset_non_integer": {
+            "message": "Eelseade peab olema t\u00e4isarv, saadud: {preset_id}"
+        },
+        "unsupported_media_type": {
+            "message": "Russoundi tsooni toetuseta meediumit\u00fc\u00fcp: {media_type}"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "zone_source_exclusion": "Tsooni allika v\u00e4listamine"
+                },
+                "data_description": {
+                    "zone_source_exclusion": "Kui see on lubatud, peidab Home Assistant tsooni allikate loendist allikad, mis on tsooni jaoks keelatud."
+                }
+            }
+        }
+    },
+    "selector": {
+        "connection_type": {
+            "options": {
+                "serial": "Serial/USB",
+                "tcp": "TCP/IP"
+            }
+        }
+    }
+}
