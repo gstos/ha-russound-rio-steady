@@ -163,3 +163,22 @@ def test_noisy_controller_keeps_all_zones(ha_only: bool) -> None:
             await fake.stop()
 
     run(body())
+
+
+def test_unreachable_controller_raises_os_error() -> None:
+    """Setup against a dead bridge must fail with an OSError/TimeoutError, which
+    the integration maps to ConfigEntryNotReady (HA then retries by itself)."""
+
+    async def body():
+        server = await asyncio.start_server(lambda r, w: None, "127.0.0.1", 0)
+        port = server.sockets[0].getsockname()[1]
+        server.close()
+        await server.wait_closed()
+        client = make_client(port, ha_only=False)
+        try:
+            with pytest.raises((OSError, TimeoutError)):
+                await client.connect()
+        finally:
+            await client.disconnect()
+
+    run(body())

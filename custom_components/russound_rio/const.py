@@ -13,7 +13,9 @@ SELECT_SOURCE_DELAY = 0.5
 RUSSOUND_RIO_EXCEPTIONS = (
     CommandError,
     RussoundError,
-    ConnectionRefusedError,
+    # Any socket error (refused, host unreachable, reset, ...) means "not ready
+    # yet": HA then retries setup on its own instead of giving up.
+    OSError,
     TimeoutError,
     asyncio.CancelledError,
 )

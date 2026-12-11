@@ -25,7 +25,7 @@
   "requirements": [
     "aiorussound>=5.0.2"
   ],
-  "version": "5.0.2-steady.1",
+  "version": "5.0.2-steady.2",
   "zeroconf": [
     "_rio._tcp.local."
   ]
