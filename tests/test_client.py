@@ -182,3 +182,49 @@ def test_unreachable_controller_raises_os_error() -> None:
             await client.disconnect()
 
     run(body())
+
+
+async def reboot_and_check(fake: FakeRio, client: RussoundRIOClient, silence: float) -> None:
+    """The controller reboots while the link stays up: zone 3 was on, comes back
+    off, and (in WATCH mode) push updates must work again."""
+    fake.external_change("C[1].Z[3]", "status", "ON")
+    await wait_for(lambda: zones(client)[3].status is True, what="zone 3 on")
+    connections = sum(1 for k, _ in client.events if k == CallbackType.CONNECTION)
+
+    fake.reboot(silence=silence)
+    await wait_for(lambda: zones(client)[3].status is False, timeout=15, what="state after reboot")
+    if not client.ha_only:
+        await wait_for(lambda: fake.watch_count() == 6, what="re-subscribe after reboot")
+        fake.external_change("C[1].Z[2]", "volume", "37")
+        await wait_for(lambda: zones(client)[2].volume == 37, what="push after reboot")
+    # Recovered on the live link, without a reconnect.
+    assert sum(1 for k, _ in client.events if k == CallbackType.CONNECTION) == connections
+
+
+@pytest.mark.parametrize("ha_only", [False, True], ids=["watch", "ha_only"])
+def test_reboot_with_missed_keepalive(ha_only: bool) -> None:
+    async def body():
+        fake = FakeRio()
+        client = await setup(fake, ha_only)
+        try:
+            await reboot_and_check(fake, client, silence=1.6)
+        finally:
+            await client.disconnect()
+            await fake.stop()
+
+    run(body())
+
+
+def test_watch_reboot_without_missed_keepalive() -> None:
+    """A reboot fast enough to miss no keepalive is caught by the periodic resync."""
+
+    async def body():
+        fake = FakeRio()
+        client = await setup(fake, ha_only=False)
+        try:
+            await reboot_and_check(fake, client, silence=0)
+        finally:
+            await client.disconnect()
+            await fake.stop()
+
+    run(body())

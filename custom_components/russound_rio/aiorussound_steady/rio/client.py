@@ -66,8 +66,10 @@ class RussoundRIOClient:
       updated in place;
     * every (re)connect re-runs setup: WATCH subscriptions in watch mode, a
       full resync in ha_only mode; entities are told when the link is back;
-    * ha_only mode: no WATCH at all. After each command the zone is read back,
-      and a light resync runs every ``resync_interval`` seconds.
+    * a light resync runs every ``resync_interval`` seconds in both modes, and
+      a controller reboot behind a serial bridge (link up, state and WATCH
+      lost) is detected and the session rebuilt;
+    * ha_only mode: no WATCH at all. After each command the zone is read back.
     """
 
     ZONE_FAST_KEYS = ("status", "volume", "mute", "currentSource")
@@ -131,6 +133,7 @@ class RussoundRIOClient:
         self._readback: dict[str, set[str]] = {}
         self._readback_task: Optional[Task] = None
         self._session_ok = False
+        self._push_count = 0  # WATCH notifications received (drift detection)
         self._pending_cmd: Optional[str] = None
 
     # ------------------------------------------------------------------
@@ -297,6 +300,7 @@ class RussoundRIOClient:
                     elif msg.type == "S":
                         _LOGGER.debug("Ignoring unmatched reply %s (waiting for %s)", key, expect)
                 if msg.type == "N" and msg.branch and msg.leaf:
+                    self._push_count += 1
                     subscription = self._subscriptions.get(msg.branch)
                     if subscription:
                         await subscription()
@@ -421,18 +425,36 @@ class RussoundRIOClient:
             await self._close_transport()
 
     async def _keep_alive(self) -> None:
-        """Light keepalive; in ha_only mode also a periodic light resync."""
+        """Light keepalive plus a periodic light resync (both modes).
+
+        A controller can reboot while a serial bridge keeps the TCP link up, so
+        the socket never drops. It then comes back with every zone off and no
+        WATCH subscriptions. Two checks catch that:
+        * a missed keepalive followed by an answer rebuilds the session;
+        * in WATCH mode, a resync that finds a value no push update explained
+          means the subscriptions are gone, so they are renewed.
+        """
         next_resync = self._loop.time() + self._resync_interval
         misses = 0
         while True:
             await asyncio.sleep(self._keepalive_interval)
             try:
-                if (
-                    self.ha_only
-                    and self._metadata_loaded
-                    and self._loop.time() >= next_resync
-                ):
-                    await self._resync(full=False)
+                if misses:
+                    await self.request("VERSION")
+                    _LOGGER.warning(
+                        "Russound controller answering again; refreshing the session"
+                    )
+                    await self._refresh_session()
+                    next_resync = self._loop.time() + self._resync_interval
+                elif self._metadata_loaded and self._loop.time() >= next_resync:
+                    pushes = self._push_count
+                    changed = await self._resync(full=False)
+                    if changed and not self.ha_only and self._push_count == pushes:
+                        _LOGGER.warning(
+                            "Russound state changed without push updates; "
+                            "renewing WATCH subscriptions"
+                        )
+                        await self._subscribe_all()
                     next_resync = self._loop.time() + self._resync_interval
                 else:
                     await self.request("VERSION")
@@ -596,6 +618,14 @@ class RussoundRIOClient:
         self._rebuild_sources()
         self._rebuild_zones()
 
+    async def _refresh_session(self) -> None:
+        """Rebuild the session on a live link (the controller may have rebooted)."""
+        if not self._metadata_loaded:
+            return
+        if not self.ha_only:
+            await self._subscribe_all()
+        await self._resync(full=False, force_notify=True)
+
     async def _subscribe_all(self) -> None:
         branches = {"System": self._async_handle_system}
         for source_id in self._known_sources:
@@ -639,7 +669,10 @@ class RussoundRIOClient:
                 else:
                     _LOGGER.debug("No value for %s this round", full)
 
-    async def _resync(self, full: bool, notify: bool = True) -> None:
+    async def _resync(
+        self, full: bool, notify: bool = True, force_notify: bool = False
+    ) -> bool:
+        """Read state back from the controller. Returns True if anything changed."""
         before = repr(self.state)
         if full:
             for source_id in sorted(self._known_sources):
@@ -647,10 +680,12 @@ class RussoundRIOClient:
         keys = self.ZONE_FULL_KEYS if full else self.ZONE_FAST_KEYS
         for controller_id, zone_id in sorted(self._known_zones):
             await self._read_keys(zone_device_str(controller_id, zone_id), keys)
-        if notify and repr(self.state) != before:
+        changed = repr(self.state) != before
+        if (notify and changed) or force_notify:
             self._rebuild_sources()
             self._rebuild_zones()
             await self.do_state_update_callbacks(CallbackType.STATE)
+        return changed
 
     def schedule_readback(self, device_str: str, extra_key: Optional[str] = None) -> None:
         """After a command, read the zone back so HA shows the real state."""

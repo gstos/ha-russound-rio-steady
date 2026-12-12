@@ -23,13 +23,15 @@ library. This component bundles a modified copy of aiorussound 5.0.2 with these 
 | A reconnect replaces the controller with an empty one, so all zones are lost | The controller is updated in place and the zones stay |
 | After a reconnect nothing is re-subscribed and entities stay unavailable | Every reconnect restores the session (WATCH subscriptions or a resync) and marks entities available again |
 | On disconnect the socket stays open | The socket is closed, so single-client serial bridges free their slot |
+| A controller reboot behind a serial bridge (the link stays up) goes unnoticed: stale state, no more push updates | A missed keepalive or a resync that finds unexplained changes rebuilds the session; a light resync runs every 5 minutes in both modes |
 
 ### Option: "Home Assistant is the only controller"
 
 Settings → Devices & services → Russound RIO → **Configure**.
 
 - **Off (default):** WATCH push updates, as in the built-in integration. Changes
-  made from keypads or the Russound app show up immediately.
+  made from keypads or the Russound app show up immediately. A light resync every
+  5 minutes checks that the push updates are still flowing.
 - **On:** for setups where nothing else changes the amplifier. No WATCH
   subscriptions, so the controller has much less to send. Each command is followed
   by a readback of that zone, and a light resync (power, volume, mute, source)

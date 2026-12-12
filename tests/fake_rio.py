@@ -10,6 +10,7 @@ from __future__ import annotations
 import asyncio
 import random
 import re
+import time
 
 CMD_SET = re.compile(r'^SET (\S+)\.(\w+)="(.*)"$')
 
@@ -56,6 +57,7 @@ class FakeRio:
         self.port = 0
         self.clients: dict[asyncio.StreamWriter, set[str]] = {}
         self.commands: list[str] = []
+        self.silent_until = 0.0
 
     async def start(self) -> None:
         self.server = await asyncio.start_server(self._handle, "127.0.0.1", 0)
@@ -73,6 +75,15 @@ class FakeRio:
             writer.close()
         self.clients.clear()
 
+    def reboot(self, silence: float = 0.0) -> None:
+        """Reboot behind a serial bridge: the TCP links stay up, but every zone
+        goes back to its power-on state, all WATCH subscriptions are lost and
+        nothing is answered for ``silence`` seconds."""
+        self.state = default_state()
+        for watches in self.clients.values():
+            watches.clear()
+        self.silent_until = time.monotonic() + silence
+
     def watch_count(self) -> int:
         return sum(len(w) for w in self.clients.values())
 
@@ -85,7 +96,7 @@ class FakeRio:
     # -- protocol -------------------------------------------------------------
 
     def _send(self, writer: asyncio.StreamWriter, line: str, reply: bool = True) -> None:
-        if writer.is_closing():
+        if writer.is_closing() or time.monotonic() < self.silent_until:
             return
         if self.rand.random() < self.junk:
             writer.write(b"E Command not found: +illegal-characters\r\n")
